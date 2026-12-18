@@ -1,0 +1,19 @@
+[project]
+name = "db-migration"
+version = "0.1.0"
+description = "Minimal PostgreSQL SQL-file migrations"
+requires-python = ">=3.9"
+dependencies = ["psycopg[binary]>=3.1"]
+
+[dependency-groups]
+dev = [
+    "pytest",
+    "testcontainers[postgres]>=4.13.0",
+]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["db_migration"]
